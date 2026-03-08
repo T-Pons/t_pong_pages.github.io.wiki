@@ -1,5 +1,7 @@
-h2.WIKIページ in t_pong_pages.github.io wiki!
+h1. WIKIページ
 {{toc}} 
+h2. t_pong_pages.github.io wiki!
+
 h3. これは何？
 サイト作成でいろいろ研究している最中の寄り道。
 
