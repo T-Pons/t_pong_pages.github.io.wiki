@@ -1,5 +1,5 @@
 h1. WIKIページ
-{{toc}} 
+<!-- {{toc}} -->
 h2. t_pong_pages.github.io wiki!
 
 h3. これは何？
