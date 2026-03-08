@@ -1,0 +1,4 @@
+Welcome to the t_pong_pages.github.io wiki!
+== テキスタイル慣れちゃってるのが問題だな。==
+早くmarkdownなれないと
+
